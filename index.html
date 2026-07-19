@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>De La Salle John Bosco College</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header id="navbar">
+    <div class="nav-container">
+      <button class="nav-logo" onclick="showPage('home')">
+        <div class="logo-badge">DLJB</div>
+        <div class="logo-text">
+          <span>DE LA SALLE</span>
+          <small>JOHN BOSCO COLLEGE</small>
+        </div>
+      </button>
+      <nav class="nav-links">
+        <button onclick="showPage('home')"    data-page="home">Home</button>
+        <button onclick="showPage('about')"   data-page="about">About</button>
+        <button onclick="showPage('admissions')" data-page="admissions">Admissions</button>
+        <button onclick="showPage('articles')" data-page="articles">Articles</button>
+        <button onclick="showPage('contact')" data-page="contact">Contact</button>
+        <button class="btn-apply" onclick="showPage('admissions')">Apply Now →</button>
+      </nav>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <button onclick="showPage('home');closeMenu()">Home</button>
+      <button onclick="showPage('about');closeMenu()">About</button>
+      <button onclick="showPage('admissions');closeMenu()">Admissions</button>
+      <button onclick="showPage('articles');closeMenu()">Articles</button>
+      <button onclick="showPage('contact');closeMenu()">Contact</button>
+    </div>
+  </header>
+
+  <!-- PAGES -->
+  <main>
+    <!-- HOME -->
+    <section id="page-home" class="page active">
+      <div class="hero">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1600&h=900&fit=crop&auto=format" alt="Campus" class="hero-bg"/>
+        <div class="hero-overlay"></div>
+        <div class="hero-shapes">
+          <div class="shape s1"></div>
+          <div class="shape s2"></div>
+          <div class="shape s3"></div>
+        </div>
+        <div class="hero-content fade-in">
+          <span class="badge">✦ Excellence in Education Since 1974 ✦</span>
+          <h1 class="hero-title">
+            De La Salle
+            <span class="gradient-text">John Bosco</span>
+            <span class="hero-sub">College</span>
+          </h1>
+          <p>Nurturing young minds with faith, excellence, and service. A tradition of holistic education from elementary to college.</p>
+          <div class="hero-btns">
+            <button class="btn-primary" onclick="showPage('admissions')">Apply for Admission →</button>
+            <button class="btn-outline" onclick="showPage('about')">Learn More</button>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <span>Scroll</span>
+          <div class="scroll-dot"></div>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat reveal"><strong>50+</strong><span>Years of Excellence</span></div>
+        <div class="stat reveal"><strong>5,000+</strong><span>Students Enrolled</span></div>
+        <div class="stat reveal"><strong>300+</strong><span>Faculty Members</span></div>
+        <div class="stat reveal"><strong>25,000+</strong><span>Alumni Worldwide</span></div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <span class="tag">Explore</span>
+          <h2>Discover DLJBC</h2>
+          <p>Everything you need in one place</p>
+        </div>
+        <div class="cards-4">
+          <div class="quick-card green reveal" onclick="showPage('admissions')">
+            <div class="qc-icon">🎓</div>
+            <h3>Admissions</h3>
+            <p>Start your journey here</p>
+            <span class="arrow">→</span>
+          </div>
+          <div class="quick-card yellow reveal" onclick="showPage('about')">
+            <div class="qc-icon">🏛️</div>
+            <h3>About Us</h3>
+            <p>Our legacy &amp; mission</p>
+            <span class="arrow">→</span>
+          </div>
+          <div class="quick-card dark-green reveal" onclick="showPage('articles')">
+            <div class="qc-icon">📰</div>
+            <h3>Articles</h3>
+            <p>News &amp; achievements</p>
+            <span class="arrow">→</span>
+          </div>
+          <div class="quick-card teal reveal" onclick="showPage('contact')">
+            <div class="qc-icon">📬</div>
+            <h3>Contact</h3>
+            <p>Get in touch with us</p>
+            <span class="arrow">→</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section why-section">
+        <div class="why-text reveal">
+          <span class="tag">Why Choose Us</span>
+          <h2>Where Every Student <em>Thrives</em></h2>
+          <ul class="features-list">
+            <li><span class="star">✦</span><div><strong>Lasallian Values</strong><p>Rooted in faith, zeal, and community service.</p></div></li>
+            <li><span class="star">✦</span><div><strong>Academic Excellence</strong><p>Consistent top performer in national examinations.</p></div></li>
+            <li><span class="star">✦</span><div><strong>Holistic Development</strong><p>Sports, arts, leadership, and character formation.</p></div></li>
+            <li><span class="star">✦</span><div><strong>Modern Facilities</strong><p>State-of-the-art classrooms, labs, and libraries.</p></div></li>
+          </ul>
+        </div>
+        <div class="why-img reveal">
+          <div class="img-wrap"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&h=600&fit=crop&auto=format" alt="Classroom"/></div>
+          <div class="img-badge">A+ <small>Accredited</small></div>
+          <div class="img-thumb"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=200&h=200&fit=crop&auto=format" alt="Campus"/></div>
+        </div>
+      </div>
+
+      <div class="cta-banner reveal">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&h=500&fit=crop&auto=format" alt="Graduation" class="cta-bg"/>
+        <div class="cta-overlay"></div>
+        <div class="cta-content">
+          <h2>Ready to Begin Your Journey?</h2>
+          <p>Join thousands of students who found their calling at DLJBC.</p>
+          <button class="btn-primary" onclick="showPage('admissions')">Start Your Application Today</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMISSIONS -->
+    <section id="page-admissions" class="page">
+      <div class="page-hero green-hero">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1600&h=700&fit=crop&auto=format" alt="Students" class="hero-bg" style="opacity:0.2"/>
+        <div class="hero-overlay"></div>
+        <div class="page-hero-content">
+          <span class="badge">Admissions Open · SY 2024–2025</span>
+          <h1>Begin Your DLJBC Journey</h1>
+          <p>From Elementary to College — a complete educational pathway for every learner.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <span class="tag">Our Programs</span>
+          <h2>One School, Every Stage</h2>
+        </div>
+        <div class="programs-grid">
+          <div class="program-card reveal">
+            <div class="prog-img" style="background:linear-gradient(135deg,#34d399,#059669)">
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700&h=450&fit=crop&auto=format" alt="Elementary"/>
+              <div class="prog-label"><span>🏫</span><h3>Elementary</h3><p>Grades 1 – 6</p></div>
+            </div>
+            <div class="prog-body">
+              <p>A warm, nurturing environment where young learners build a strong foundation in academics, values, and faith.</p>
+              <ul><li>✓ Character Formation</li><li>✓ Core Academics</li><li>✓ Arts, Music & PE</li><li>✓ Values Integration</li></ul>
+              <button class="btn-prog green-grad">Learn More →</button>
+            </div>
+          </div>
+          <div class="program-card reveal">
+            <div class="prog-img" style="background:linear-gradient(135deg,#059669,#065f46)">
+              <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700&h=450&fit=crop&auto=format" alt="Junior High"/>
+              <div class="prog-label"><span>📚</span><h3>Junior High School</h3><p>Grades 7 – 10</p></div>
+            </div>
+            <div class="prog-body">
+              <p>Developing critical thinkers and responsible citizens through a balanced K-12 aligned curriculum.</p>
+              <ul><li>✓ STEM Integration</li><li>✓ Research Skills</li><li>✓ Leadership Training</li><li>✓ Sports Programs</li></ul>
+              <button class="btn-prog dark-green-grad">Learn More →</button>
+            </div>
+          </div>
+          <div class="program-card reveal">
+            <div class="prog-img" style="background:linear-gradient(135deg,#fbbf24,#d97706)">
+              <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=700&h=450&fit=crop&auto=format" alt="Senior High"/>
+              <div class="prog-label"><span>🎯</span><h3>Senior High School</h3><p>Grades 11 – 12</p></div>
+            </div>
+            <div class="prog-body">
+              <p>STEM · ABM · HUMSS · GAS strands plus TVL tracks designed for college and career readiness.</p>
+              <ul><li>✓ Multiple Strands</li><li>✓ Research & Thesis</li><li>✓ College Prep</li><li>✓ Industry Immersion</li></ul>
+              <button class="btn-prog yellow-grad">Learn More →</button>
+            </div>
+          </div>
+          <div class="program-card reveal">
+            <div class="prog-img" style="background:linear-gradient(135deg,#0d9488,#065f46)">
+              <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=700&h=450&fit=crop&auto=format" alt="College"/>
+              <div class="prog-label"><span>🎓</span><h3>College</h3><p>Bachelor's Degrees</p></div>
+            </div>
+            <div class="prog-body">
+              <p>CHED-recognized degree programs by distinguished faculty committed to academic rigor and excellence.</p>
+              <ul><li>✓ BS Education</li><li>✓ BS Business Admin</li><li>✓ BS Computer Science</li><li>✓ BS Criminology</li></ul>
+              <button class="btn-prog teal-grad">Learn More →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section steps-section">
+        <div class="section-header">
+          <span class="tag">How to Apply</span>
+          <h2>3 Simple Steps</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card reveal"><div class="step-num">01</div><h3>Submit Documents</h3><ul><li>Filled application form</li><li>PSA Birth Certificate</li><li>Latest Report Card</li><li>2×2 ID Photos (4 pcs)</li><li>Baptismal Certificate</li></ul></div>
+          <div class="step-card reveal"><div class="step-num">02</div><h3>Entrance Exam</h3><ul><li>Scheduled testing date</li><li>Bring exam permit + ID</li><li>No. 2 pencils required</li><li>Results within 3 days</li><li>Interview if required</li></ul></div>
+          <div class="step-card reveal"><div class="step-num">03</div><h3>Enrollment Proper</h3><ul><li>Receive admission notice</li><li>Pay enrollment fees</li><li>Submit remaining docs</li><li>Get class schedule</li><li>Attend orientation</li></ul></div>
+        </div>
+        <div class="center-btn"><button class="btn-primary">Download Application Form ↓</button></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="page-about" class="page">
+      <div class="page-hero about-hero">
+        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=1600&h=700&fit=crop&auto=format" alt="Campus" class="hero-bg" style="opacity:0.12"/>
+        <div class="hero-overlay"></div>
+        <div class="about-hero-grid">
+          <div class="about-hero-text">
+            <span class="badge">Est. 1974 · Celebrating 50 Years</span>
+            <h1>Our Story,<br/><span style="color:#fbbf24">Our Legacy</span></h1>
+            <p>For five decades, De La Salle John Bosco College has stood as a beacon of faith, learning, and service.</p>
+          </div>
+          <div class="about-hero-img"><img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&h=600&fit=crop&auto=format" alt="School"/></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="mvv-grid">
+          <div class="mvv-card dark reveal"><h4>Mission</h4><p>To provide quality Lasallian-Salesian education rooted in Christian values, academic rigor, and genuine concern for the youth, particularly the poor and marginalized.</p></div>
+          <div class="mvv-card yellow reveal"><h4>Vision</h4><p>DLJBC envisions a community of faith-driven, competent, and socially responsible graduates who lead positive change in families, communities, and the world.</p></div>
+          <div class="mvv-card green reveal"><h4>Core Values</h4><p>Faith · Excellence · Service · Community · Integrity · Innovation · Compassion</p></div>
+        </div>
+      </div>
+
+      <div class="section why-section">
+        <div class="why-img reveal">
+          <div class="img-wrap"><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=600&fit=crop&auto=format" alt="Graduation"/></div>
+          <div class="img-thumb right"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=300&h=300&fit=crop&auto=format" alt="Library"/></div>
+        </div>
+        <div class="why-text reveal">
+          <span class="tag">About DLJBC</span>
+          <h2>A Tradition Built on Faith, Service &amp; Excellence</h2>
+          <p>De La Salle John Bosco College is a Catholic educational institution founded in 1974 by the De La Salle Brothers. From a modest community school, it has grown to serve over 5,000 students across all educational levels.</p>
+          <p style="margin-top:12px">Our unique Lasallian-Salesian charism sets us apart — combining academic discipline with warm pastoral care. Every student is known by name and nurtured to their fullest potential.</p>
+        </div>
+      </div>
+
+      <div class="section timeline-section">
+        <div class="section-header">
+          <span class="tag">Our History</span>
+          <h2>Five Decades of Building Futures</h2>
+        </div>
+        <div class="timeline">
+          <div class="tl-item reveal"><div class="tl-dot">1974</div><div class="tl-text">School founded by the De La Salle Brothers in partnership with the Salesians of Don Bosco.</div></div>
+          <div class="tl-item reveal"><div class="tl-dot">1980</div><div class="tl-text">Elementary Department fully accredited by the Department of Education.</div></div>
+          <div class="tl-item reveal"><div class="tl-dot">1990</div><div class="tl-text">High School Department formally opened with the first graduating batch of 120 students.</div></div>
+          <div class="tl-item reveal"><div class="tl-dot">2000</div><div class="tl-text">College Department established, offering four pioneering degree programs.</div></div>
+          <div class="tl-item reveal"><div class="tl-dot">2010</div><div class="tl-text">Major campus expansion completed — new science complex, gymnasium, and chapel inaugurated.</div></div>
+          <div class="tl-item reveal"><div class="tl-dot">2019</div><div class="tl-text">Senior High School officially implemented under the K-12 education program.</div></div>
+          <div class="tl-item reveal"><div class="tl-dot">2024</div><div class="tl-text">Golden Jubilee — 50 years of Lasallian-Salesian excellence celebrated with the entire community.</div></div>
+        </div>
+      </div>
+
+      <div class="section team-section">
+        <div class="section-header light">
+          <h2>School Leadership</h2>
+          <p>Guiding DLJBC with wisdom, faith, and dedication</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card reveal"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=300&fit=crop&auto=format" alt="Director"/><h3>Br. Michael Santos, FSC</h3><p>School Director</p></div>
+          <div class="team-card reveal"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&fit=crop&auto=format" alt="President"/><h3>Dr. Maria Reyes</h3><p>School President</p></div>
+          <div class="team-card reveal"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&auto=format" alt="Director"/><h3>Prof. Juan dela Cruz</h3><p>Academic Director</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICLES -->
+    <section id="page-articles" class="page">
+      <div class="page-hero articles-hero">
+        <div class="watermark">NEWS</div>
+        <div class="page-hero-content">
+          <span class="badge">School News &amp; Updates</span>
+          <h1>DLJBC Articles</h1>
+          <p>Stories of triumph, faith, service, and discovery from our community.</p>
+          <div class="tag-filters">
+            <button class="filter-btn active" data-filter="all" onclick="filterArticles(this,'all')">All</button>
+            <button class="filter-btn" data-filter="academics" onclick="filterArticles(this,'academics')">Academics</button>
+            <button class="filter-btn" data-filter="sports" onclick="filterArticles(this,'sports')">Sports</button>
+            <button class="filter-btn" data-filter="events" onclick="filterArticles(this,'events')">Events</button>
+            <button class="filter-btn" data-filter="achievements" onclick="filterArticles(this,'achievements')">Achievements</button>
+            <button class="filter-btn" data-filter="community" onclick="filterArticles(this,'community')">Community</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="sub-heading">✦ Featured Stories</h2>
+        <div class="featured-grid">
+          <div class="feat-card reveal" data-cat="achievements">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=700&h=450&fit=crop&auto=format" alt="Science"/>
+            <div class="feat-overlay"><span class="art-tag">Achievements</span><h3>DLJBC Students Sweep National Science Olympiad</h3><p>June 12, 2024</p></div>
+          </div>
+          <div class="feat-card reveal" data-cat="events">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&h=450&fit=crop&auto=format" alt="Jubilee"/>
+            <div class="feat-overlay"><span class="art-tag">Events</span><h3>Golden Jubilee: Celebrating 50 Years of Lasallian Excellence</h3><p>May 28, 2024</p></div>
+          </div>
+        </div>
+
+        <h2 class="sub-heading" style="margin-top:40px">More Stories</h2>
+        <div class="articles-grid">
+          <div class="article-card reveal" data-cat="sports">
+            <div class="art-img"><img src="https://images.unsplash.com/photo-1546519638405-a9d1b4f75c75?w=700&h=450&fit=crop&auto=format" alt="Basketball"/></div>
+            <div class="art-body"><span class="art-tag small">Sports</span><h3>Bosco Warriors Claim Regional Basketball Title</h3><p>The DLJBC Bosco Warriors claimed the title in a thrilling overtime victory.</p><div class="art-footer"><span>April 15, 2024</span><span class="read-more">Read →</span></div></div>
+          </div>
+          <div class="article-card reveal" data-cat="academics">
+            <div class="art-img"><img src="https://images.unsplash.com/photo-1562564055-71e051d33c19?w=700&h=450&fit=crop&auto=format" alt="STEM"/></div>
+            <div class="art-body"><span class="art-tag small">Academics</span><h3>New PHP 15M STEM Center Opens Its Doors</h3><p>A brand-new STEM facility featuring robotics labs and a digital planetarium was inaugurated.</p><div class="art-footer"><span>March 22, 2024</span><span class="read-more">Read →</span></div></div>
+          </div>
+          <div class="article-card reveal" data-cat="community">
+            <div class="art-img"><img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=700&h=450&fit=crop&auto=format" alt="Outreach"/></div>
+            <div class="art-body"><span class="art-tag small">Community</span><h3>DLJBC Volunteers Reach 500 Families in Outreach Drive</h3><p>Over 300 student volunteers distributed goods and conducted livelihood workshops.</p><div class="art-footer"><span>Feb 8, 2024</span><span class="read-more">Read →</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="newsletter-bar">
+        <h2>Stay in the Loop</h2>
+        <p>Get the latest news and updates delivered to your inbox.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com"/>
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="page-contact" class="page">
+      <div class="page-hero green-hero">
+        <div class="page-hero-content">
+          <span class="badge">We're Here to Help</span>
+          <h1>Get In Touch</h1>
+          <p>Whether it's about admissions, academics, or just saying hello — we'd love to hear from you.</p>
+        </div>
+      </div>
+
+      <div class="section contact-grid">
+        <div class="contact-info reveal">
+          <h2>Contact Information</h2>
+          <div class="info-item"><div class="info-icon"><p><i class="fa-solid fa-location-dot"></i></div><div><strong>Address</strong><p>123 Lasallian Avenue, Brgy. San Juan, Tarlac City, 2300</p></div></div>
+          <div class="info-item"><div class="info-icon">📞</div><div><strong>Phone</strong><p>(045) 982-4567 / (045) 982-4568</p></div></div>
+          <div class="info-item"><div class="info-icon">✉️</div><div><strong>Email</strong><p>admissions@dljbc.edu.ph</p></div></div>
+          <div class="info-item"><div class="info-icon">🕐</div><div><strong>Office Hours</strong><p>Mon–Fri: 7:00 AM – 5:00 PM · Sat: 8:00 AM – 12:00 PM</p></div></div>
+          <div class="contact-img"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&h=400&fit=crop&auto=format" alt="Campus"/></div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <h2>Send Us a Message</h2>
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <div class="form-group"><label>Full Name</label><input type="text" placeholder="Juan dela Cruz" required/></div>
+            <div class="form-group"><label>Email Address</label><input type="email" placeholder="juan@example.com" required/></div>
+            <div class="form-group"><label>Subject</label><input type="text" placeholder="Admission Inquiry" required/></div>
+            <div class="form-group"><label>Message</label><textarea rows="5" placeholder="Tell us how we can help..." required></textarea></div>
+            <button type="submit" class="btn-submit">Send Message →</button>
+          </form>
+          <div id="formSuccess" class="form-success" style="display:none">
+            🎉 <strong>Message Sent!</strong> We'll get back to you within 1–2 business days.
+          </div>
+        </div>
+      </div>
+
+      <div class="map-banner">
+        <img src="https://images.unsplash.com/photo-1570797197190-8e003a00c846?w=1600&h=400&fit=crop&auto=format" alt="Campus aerial"/>
+        <div class="map-overlay"><div class="map-label"><div>📍</div><p>123 Lasallian Avenue, Tarlac City</p><small>Click to open in Google Maps</small></div></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 De La Salle John Bosco College. All rights reserved.</p>
+      <p class="footer-motto">FAITH · EXCELLENCE · SERVICE</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
